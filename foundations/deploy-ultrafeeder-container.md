@@ -78,6 +78,8 @@ services:
         mlat,skyfeed.hpradar.com,31090;
         adsb,dati.flyitalyadsb.com,4905,beast_reduce_plus_out;
         mlat,dati.flyitalyadsb.com,30100;
+        adsb,feed.ulsterradar.com,30004,beast_reduce_plus_out;
+        mlat,mlat.ulsterradar.com,31092;
         adsb,feed1.adsbexchange.com,30004,beast_reduce_plus_out;
         mlat,feed.adsbexchange.com,31090;
         # mlathub,planewatch,30105,beast_in;
@@ -148,6 +150,7 @@ There are several aggregators, both non-profit and commercial, that can directly
 | ADSB Exchange   | C                              | Large aggregator owned by JetNet                          | adsb:`feed1.adsbexchange.com` port `30004`<br/>mlat: `feed.adsbexchange.com` port `31090`  |
 | Fly Italy ADSB  | N                              | Run by a few aviation enthusiasts in Italy                | adsb: `dati.flyitalyadsb.com` port `4905`<br/>mlat: `dati.flyitalyadsb.com` port `30100`   |
 | AvioADSB        | C                              | Community receiver network with a free API                | adsb: `feed.avioadsb.org` port `30004`<br/>mlat: `feed.avioadsb.org` port `31004`          |
+| Ulster Radar    | C                              | Independent flight and ship tracker, free for feeders     | adsb:`feed.ulsterradar.com` port `30004`<br/>mlat: `mlat.ulsterradar.com` port `31092`     |
 
 When feeding AdsbExchange, Ultrafeeder will send statistics to adsbexchange.com by default. See the description of the `ADSBX_STATS` parameter on how to disable this.
 
