@@ -80,6 +80,7 @@ services:
         mlat,dati.flyitalyadsb.com,30100;
         adsb,feed.ulsterradar.com,30004,beast_reduce_plus_out;
         mlat,mlat.ulsterradar.com,31092;
+        adsb,feed.getsquawk.app,30004,beast_reduce_plus_out;
         adsb,feed1.adsbexchange.com,30004,beast_reduce_plus_out;
         mlat,feed.adsbexchange.com,31090;
         # mlathub,planewatch,30105,beast_in;
@@ -151,6 +152,7 @@ There are several aggregators, both non-profit and commercial, that can directly
 | Fly Italy ADSB  | N                              | Run by a few aviation enthusiasts in Italy                | adsb: `dati.flyitalyadsb.com` port `4905`<br/>mlat: `dati.flyitalyadsb.com` port `30100`   |
 | AvioADSB        | C                              | Community receiver network with a free API                | adsb: `feed.avioadsb.org` port `30004`<br/>mlat: `feed.avioadsb.org` port `31004`          |
 | Ulster Radar    | C                              | Independent flight and ship tracker, free for feeders     | adsb:`feed.ulsterradar.com` port `30004`<br/>mlat: `mlat.ulsterradar.com` port `31092`     |
+| Squawk          | C                              | Independent iOS flight tracker, no account needed to feed | adsb:`feed.getsquawk.app` port `30004`<br/>mlat: no MLAT                                   |
 
 When feeding AdsbExchange, Ultrafeeder will send statistics to adsbexchange.com by default. See the description of the `ADSBX_STATS` parameter on how to disable this.
 
