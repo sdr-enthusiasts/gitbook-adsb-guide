@@ -29,6 +29,7 @@ These ADS-B data can be received by ~~nerds~~ enthusiasts using Software Defined
 - [ADS-B Exchange](https://adsbexchange.com)
 - [AvioADSB](https://avioadsb.org)
 - [Ulster Radar](https://ulsterradar.com/)
+- [Squawk](https://getsquawk.app/feed)
 
 ## Objective
 
